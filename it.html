@@ -284,10 +284,10 @@
   .book h2{color:var(--ink);font-size:clamp(2.1rem,6vw,3.4rem);max-width:18ch}
   .book__form{margin-top:clamp(28px,5vw,40px);display:grid;gap:14px}
   .field label{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--ink-soft);display:block;margin-bottom:7px}
-  .field input{width:100%;min-height:54px;border-radius:12px;border:1px solid var(--line-l);
+  .field input,.field select{width:100%;min-height:54px;border-radius:12px;border:1px solid var(--line-l);
     background:var(--paper);color:var(--ink);font:inherit;padding:0 16px}
   .field input::placeholder{color:rgba(62,84,96,.5)}
-  .field input:focus-visible{border-color:var(--lagoon);outline-offset:0}
+  .field input:focus-visible,.field select:focus-visible{border-color:var(--lagoon);outline-offset:0}
   .book .btn{margin-top:6px}
   .book .micro{margin-top:14px;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
   .chans{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
@@ -349,6 +349,13 @@
   .dates h2{color:var(--ink)}
   .dates__grid{display:grid;gap:16px;margin-top:clamp(28px,5vw,42px)}
   @media (min-width:680px){ .dates__grid{grid-template-columns:1fr 1fr} }
+  .dates__grid .price-card:not(.price-card--wide) .price-card__price{margin-top:auto;padding-top:.6em}
+  @media (max-width:679px){
+    .dates__grid{grid-template-columns:1fr 1fr;gap:12px}
+    .dates__grid .price-card:not(.price-card--wide){padding:18px 16px}
+    .dates__grid .price-card:not(.price-card--wide) .price-card__date{font-size:1.3rem}
+    .dates__grid .price-card:not(.price-card--wide) .price-card__detail{font-size:.88rem}
+  }
   .price-card{background:var(--paper);border:1px solid var(--line-l);border-radius:var(--r);
     padding:clamp(22px,4vw,30px);display:flex;flex-direction:column;gap:.35em}
   .price-card__date{font-family:var(--f-disp);font-size:clamp(1.4rem,3.6vw,2rem);color:var(--ink);line-height:1.1}
@@ -422,63 +429,13 @@
       "offers": [
         {
           "@type": "Offer",
-          "name": "Novembre 2026",
-          "price": "1680",
-          "priceCurrency": "EUR",
-          "availability": "https://schema.org/InStock",
-          "url": "https://toursbynatalie.com/it.html#dates",
-          "validFrom": "2026-11-01",
-          "validThrough": "2026-11-30"
-        },
-        {
-          "@type": "Offer",
-          "name": "Dicembre 2026",
-          "price": "1880",
+          "name": "Viaggio d'autore, 7 giorni / 6 notti",
+          "price": "1700",
           "priceCurrency": "EUR",
           "availability": "https://schema.org/InStock",
           "url": "https://toursbynatalie.com/it.html#dates",
           "validFrom": "2026-12-01",
-          "validThrough": "2026-12-31"
-        },
-        {
-          "@type": "Offer",
-          "name": "Gennaio 2027",
-          "price": "1800",
-          "priceCurrency": "EUR",
-          "availability": "https://schema.org/InStock",
-          "url": "https://toursbynatalie.com/it.html#dates",
-          "validFrom": "2027-01-01",
-          "validThrough": "2027-01-31"
-        }
-      ]
-    },
-    {
-      "@type": "TouristTrip",
-      "@id": "https://toursbynatalie.com/it.html#retreat",
-      "name": "Ritiro yoga d'autore",
-      "url": "https://toursbynatalie.com/it.html#dates",
-      "provider": {
-        "@id": "https://toursbynatalie.com/#agency"
-      },
-      "itinerary": {
-        "@type": "Place",
-        "name": "Maldive",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "MV"
-        }
-      },
-      "departureTime": "2026-10-24",
-      "arrivalTime": "2026-10-31",
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Ritiro yoga d'autore",
-          "price": "1800",
-          "priceCurrency": "EUR",
-          "availability": "https://schema.org/InStock",
-          "url": "https://toursbynatalie.com/it.html#dates",
-          "validThrough": "2026-10-24"
+          "validThrough": "2027-05-31"
         }
       ]
     },
@@ -524,12 +481,12 @@
     <div class="hero__scrim" aria-hidden="true"></div>
     <div class="hero__in wrap">
       <h1>Le Maldive, come si vivono davvero</h1>
-      <p class="sub">Un viaggio curato su un'isola locale.<br><b>7 giorni · 8–10 persone · tutto organizzato</b></p>
+      <p class="sub">Un viaggio curato su un'isola locale.<br><b>7 giorni / 6 notti · fino a 12 persone · da&nbsp;1.700&nbsp;€</b></p>
       <div class="cta-row">
         <a class="btn" href="#book">Prenota il tuo posto</a>
         <a class="btn btn--ghost" href="#program">Guarda il programma</a>
       </div>
-      <p class="micro">Gruppo limitato · una sola partenza</p>
+      <p class="micro">Gruppi in formazione da dicembre a maggio</p>
     </div>
   </section>
 
@@ -555,7 +512,7 @@
         <li class="rise">Un itinerario curato attraverso le Maldive</li>
         <li class="rise">Un'isola locale, lontana dal rumore dei resort</li>
         <li class="rise">Un programma pronto di 7 giorni</li>
-        <li class="rise">Un gruppo di 8–10 persone</li>
+        <li class="rise">Un gruppo fino a 12 persone</li>
         <li class="rise">Oceano ogni giorno</li>
       </ul>
     </div>
@@ -621,8 +578,8 @@
       <span class="eyebrow rise">Formato e gruppo</span>
       <div class="format__card rise">
         <div class="fstat"><b>7</b><span>giorni</span></div>
-        <div class="fstat"><b>8–10</b><span>persone</span></div>
-        <div class="fstat"><b>1</b><span>partenza</span></div>
+        <div class="fstat"><b>12</b><span>persone max</span></div>
+        <div class="fstat"><b>6</b><span>notti</span></div>
         <div class="fstat"><b>∞</b><span>oceano</span></div>
         <div class="fstat"><b>✦</b><span>intimo</span></div>
         <p class="format__note">Un viaggio curato in piccolo gruppo con un programma prestabilito e un'atmosfera intima.</p>
@@ -635,8 +592,9 @@
       <div class="rise">
         <h2>Cosa è incluso</h2>
         <ul>
-          <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Hotel fronte oceano · 2 persone per camera · 7 notti + colazione</li>
-          <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Tutte le escursioni del programma</li>
+          <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Hotel fronte oceano · 2 persone per camera · 6 notti + colazione</li>
+          <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Accoglienza in aeroporto e transfer</li>
+          <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>3 escursioni a scelta — incluse nel prezzo</li>
           <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Delfini e attività in oceano</li>
           <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Isole disabitate</li>
           <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Snorkeling e barriere coralline</li>
@@ -664,7 +622,7 @@
         <picture><source srcset="media/author/face.webp" type="image/webp"><img class="author__face" src="media/author/face.jpg" alt="Natalia — la tua ospite e guida" loading="lazy" decoding="async"></picture>
         <span class="eyebrow">La tua guida</span>
         <h2>Mi chiamo Natalia</h2>
-        <p>Organizzo viaggi curati per le Maldive. Nel corso degli anni ho visitato 33 isole, esplorato l'arcipelago da un capo all'altro, e conosco non solo gli angoli più belli ma anche la cultura locale, le tradizioni, la vita quotidiana e il modo di vivere degli isolani.</p>
+        <p>Organizzo viaggi curati per le Maldive. Nel corso degli anni ho visitato 44 isole, esplorato l'arcipelago da un capo all'altro, e conosco non solo gli angoli più belli ma anche la cultura locale, le tradizioni, la vita quotidiana e il modo di vivere degli isolani.</p>
         <p>I miei viaggi sono l'occasione per vedere le vere Maldive attraverso gli occhi di chi conosce a fondo il paese, la sua gente e gli angoli più affascinanti nascosti dal turismo di massa.</p>
       </div>
     </div>
@@ -673,16 +631,18 @@
   <section class="section dates" id="dates">
     <div class="wrap">
       <span class="eyebrow rise">Date e prezzi</span>
-      <h2 class="rise">Prossimi viaggi alle Maldive 🇲🇻</h2>
+      <h2 class="rise">Gruppi in formazione per la stagione 2026/27 🇲🇻</h2>
       <div class="dates__grid">
-        <div class="price-card rise"><div class="price-card__date">24–31 ottobre 2026</div><div class="price-card__detail">Ritiro yoga d'autore</div><div class="price-card__price">1.800 €</div></div>
-        <div class="price-card rise"><div class="price-card__date">Novembre 2026</div><div class="price-card__detail">Partenze durante tutto il mese</div><div class="price-card__price">1.680 €</div></div>
-        <div class="price-card rise"><div class="price-card__date">Dicembre 2026</div><div class="price-card__detail">Partenze durante tutto il mese</div><div class="price-card__price">1.880 €</div></div>
-        <div class="price-card rise"><div class="price-card__date">Gennaio 2027</div><div class="price-card__detail">Partenze durante tutto il mese</div><div class="price-card__price">1.800 €</div></div>
+        <div class="price-card rise"><div class="price-card__date">Dicembre 2026</div><div class="price-card__detail">Data in base al gruppo</div><div class="price-card__price">da 1.700 €</div></div>
+        <div class="price-card rise"><div class="price-card__date">Gennaio 2027</div><div class="price-card__detail">Data in base al gruppo</div><div class="price-card__price">da 1.700 €</div></div>
+        <div class="price-card rise"><div class="price-card__date">Febbraio 2027</div><div class="price-card__detail">Data in base al gruppo</div><div class="price-card__price">da 1.700 €</div></div>
+        <div class="price-card rise"><div class="price-card__date">Marzo 2027</div><div class="price-card__detail">Data in base al gruppo</div><div class="price-card__price">da 1.700 €</div></div>
+        <div class="price-card rise"><div class="price-card__date">Aprile 2027</div><div class="price-card__detail">Data in base al gruppo</div><div class="price-card__price">da 1.700 €</div></div>
+        <div class="price-card rise"><div class="price-card__date">Maggio 2027</div><div class="price-card__detail">Data in base al gruppo</div><div class="price-card__price">da 1.700 €</div></div>
         <div class="price-card price-card--wide rise"><div class="price-card__date">Isola disabitata</div><div class="price-card__detail">Da 1 a 10 giorni</div><p class="price-card__text">Un'isola senza resort costosi, senza strade e senza persone — solo tu, l'oceano e la sabbia bianca. Vieni per un giorno o fermati per la notte. Scegli tu il formato e la durata.</p><div class="price-card__price price-card__price--soft">Programma e prezzi su richiesta</div></div>
       </div>
-      <p class="dates__note rise">Piccoli gruppi, isole suggestive, un oceano turchese, snorkeling con le tartarughe, isole disabitate e le vere Maldive senza il trambusto turistico.</p>
-      <p class="dates__deposit rise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6"/><circle cx="12" cy="16.5" r=".1"/></svg>Per riservare un posto — un acconto di 300 €</p>
+      <p class="dates__note rise">Fisso la data del viaggio quando il gruppo è completo, così che vada bene a tutti. Scegli un mese e ti metto in lista. Piccoli gruppi, isole suggestive, un oceano turchese, snorkeling con le tartarughe, isole disabitate e le vere Maldive senza il trambusto turistico.</p>
+      <p class="dates__deposit rise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6"/><circle cx="12" cy="16.5" r=".1"/></svg>Per riservare un posto — un acconto di 500 €</p>
       <a class="btn rise" href="#book">Prenota il tuo posto</a>
     </div>
   </section>
@@ -698,11 +658,15 @@
           <input id="f-name" type="text" placeholder="Il tuo nome">
         </div>
         <div class="field">
+          <label for="f-month">Mese preferito</label>
+          <select id="f-month"><option value="">Non so ancora</option><option>Dicembre 2026</option><option>Gennaio 2027</option><option>Febbraio 2027</option><option>Marzo 2027</option><option>Aprile 2027</option><option>Maggio 2027</option></select>
+        </div>
+        <div class="field">
           <label for="f-contact">Contatto (WhatsApp / Telegram)</label>
           <input id="f-contact" type="text" placeholder="+ numero o @handle">
         </div>
         <button class="btn" id="book-btn" type="button">Prenota il tuo posto</button>
-        <p class="micro">Il gruppo è limitato a 8–10 partecipanti</p>
+        <p class="micro">Gruppi fino a 12 partecipanti</p>
       </div>
 
       <div class="chans">
@@ -764,12 +728,23 @@
     } else { ladeVideo(v); }
   });
 
+  // Werbe-Code: Links wie toursbynatalie.com/?src=R1 haengen [R1] an die WhatsApp-Nachricht,
+  // damit Natalie sieht, welche Anzeige oder welcher Post die Anfrage gebracht hat.
+  var src = '';
+  try {
+    var p = new URLSearchParams(location.search);
+    src = (p.get('src') || p.get('utm_campaign') || sessionStorage.getItem('src') || '').replace(/[^A-Za-z0-9_-]/g,'').slice(0,20);
+    if(src) sessionStorage.setItem('src', src);
+  } catch(e) {}
   document.getElementById('book-btn').addEventListener('click', function(){
     var name = (document.getElementById('f-name').value || '').trim();
     var contact = (document.getElementById('f-contact').value || '').trim();
+    var month = document.getElementById('f-month').value;
     var msg = "Ciao Natalia! Vorrei prenotare un posto per il viaggio alle Maldive.";
     if(name) msg += ' Mi chiamo ' + name + '.';
+    if(month) msg += ' Mese preferito: ' + month + '.';
     if(contact) msg += ' Il mio contatto: ' + contact + '.';
+    if(src) msg += ' [' + src + ']';
     window.open('https://wa.me/201226883355?text=' + encodeURIComponent(msg), '_blank', 'noopener');
   });
 </script>

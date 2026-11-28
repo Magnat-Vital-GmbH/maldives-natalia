@@ -284,10 +284,10 @@
   .book h2{color:var(--ink);font-size:clamp(2.1rem,6vw,3.4rem);max-width:18ch}
   .book__form{margin-top:clamp(28px,5vw,40px);display:grid;gap:14px}
   .field label{font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;font-weight:600;color:var(--ink-soft);display:block;margin-bottom:7px}
-  .field input{width:100%;min-height:54px;border-radius:12px;border:1px solid var(--line-l);
+  .field input,.field select{width:100%;min-height:54px;border-radius:12px;border:1px solid var(--line-l);
     background:var(--paper);color:var(--ink);font:inherit;padding:0 16px}
   .field input::placeholder{color:rgba(62,84,96,.5)}
-  .field input:focus-visible{border-color:var(--lagoon);outline-offset:0}
+  .field input:focus-visible,.field select:focus-visible{border-color:var(--lagoon);outline-offset:0}
   .book .btn{margin-top:6px}
   .book .micro{margin-top:14px;font-size:.82rem;letter-spacing:.1em;text-transform:uppercase;color:var(--ink-soft)}
   .chans{display:flex;flex-wrap:wrap;gap:12px;margin-top:26px}
@@ -349,6 +349,13 @@
   .dates h2{color:var(--ink)}
   .dates__grid{display:grid;gap:16px;margin-top:clamp(28px,5vw,42px)}
   @media (min-width:680px){ .dates__grid{grid-template-columns:1fr 1fr} }
+  .dates__grid .price-card:not(.price-card--wide) .price-card__price{margin-top:auto;padding-top:.6em}
+  @media (max-width:679px){
+    .dates__grid{grid-template-columns:1fr 1fr;gap:12px}
+    .dates__grid .price-card:not(.price-card--wide){padding:18px 16px}
+    .dates__grid .price-card:not(.price-card--wide) .price-card__date{font-size:1.3rem}
+    .dates__grid .price-card:not(.price-card--wide) .price-card__detail{font-size:.88rem}
+  }
   .price-card{background:var(--paper);border:1px solid var(--line-l);border-radius:var(--r);
     padding:clamp(22px,4vw,30px);display:flex;flex-direction:column;gap:.35em}
   .price-card__date{font-family:var(--f-disp);font-size:clamp(1.4rem,3.6vw,2rem);color:var(--ink);line-height:1.1}
@@ -422,63 +429,13 @@
       "offers": [
         {
           "@type": "Offer",
-          "name": "Ноябрь 2026",
-          "price": "1680",
-          "priceCurrency": "EUR",
-          "availability": "https://schema.org/InStock",
-          "url": "https://toursbynatalie.com/#dates",
-          "validFrom": "2026-11-01",
-          "validThrough": "2026-11-30"
-        },
-        {
-          "@type": "Offer",
-          "name": "Декабрь 2026",
-          "price": "1880",
+          "name": "Авторское путешествие, 7 дней / 6 ночей",
+          "price": "1700",
           "priceCurrency": "EUR",
           "availability": "https://schema.org/InStock",
           "url": "https://toursbynatalie.com/#dates",
           "validFrom": "2026-12-01",
-          "validThrough": "2026-12-31"
-        },
-        {
-          "@type": "Offer",
-          "name": "Январь 2027",
-          "price": "1800",
-          "priceCurrency": "EUR",
-          "availability": "https://schema.org/InStock",
-          "url": "https://toursbynatalie.com/#dates",
-          "validFrom": "2027-01-01",
-          "validThrough": "2027-01-31"
-        }
-      ]
-    },
-    {
-      "@type": "TouristTrip",
-      "@id": "https://toursbynatalie.com/#retreat",
-      "name": "Авторский йога-ретрит",
-      "url": "https://toursbynatalie.com/#dates",
-      "provider": {
-        "@id": "https://toursbynatalie.com/#agency"
-      },
-      "itinerary": {
-        "@type": "Place",
-        "name": "Мальдивы",
-        "address": {
-          "@type": "PostalAddress",
-          "addressCountry": "MV"
-        }
-      },
-      "departureTime": "2026-10-24",
-      "arrivalTime": "2026-10-31",
-      "offers": [
-        {
-          "@type": "Offer",
-          "name": "Авторский йога-ретрит",
-          "price": "1800",
-          "priceCurrency": "EUR",
-          "availability": "https://schema.org/InStock",
-          "url": "https://toursbynatalie.com/#dates",
-          "validThrough": "2026-10-24"
+          "validThrough": "2027-05-31"
         }
       ]
     },
@@ -524,12 +481,12 @@
     <div class="hero__scrim" aria-hidden="true"></div>
     <div class="hero__in wrap">
       <h1>Мальдивы, которые вы проживёте по-настоящему</h1>
-      <p class="sub">Авторское путешествие на локальный остров.<br><b>7 дней · 8–10 человек · готовая программа</b></p>
+      <p class="sub">Авторское путешествие на локальный остров.<br><b>7 дней / 6 ночей · до 12 человек · от&nbsp;1&nbsp;700&nbsp;€</b></p>
       <div class="cta-row">
         <a class="btn" href="#book">Забронировать место</a>
         <a class="btn btn--ghost" href="#program">Смотреть программу</a>
       </div>
-      <p class="micro">Ограниченная группа · один заезд</p>
+      <p class="micro">Собираем группы на декабрь — май</p>
     </div>
   </section>
 
@@ -555,7 +512,7 @@
         <li class="rise">Авторский маршрут по Мальдивам</li>
         <li class="rise">Локальный остров без курортного шума</li>
         <li class="rise">Готовая программа на 7 дней</li>
-        <li class="rise">Группа 8–10 человек</li>
+        <li class="rise">Группа до 12 человек</li>
         <li class="rise">Океан каждый день</li>
       </ul>
     </div>
@@ -621,8 +578,8 @@
       <span class="eyebrow rise">Формат и группа</span>
       <div class="format__card rise">
         <div class="fstat"><b>7</b><span>дней</span></div>
-        <div class="fstat"><b>8–10</b><span>человек</span></div>
-        <div class="fstat"><b>1</b><span>заезд</span></div>
+        <div class="fstat"><b>12</b><span>человек макс.</span></div>
+        <div class="fstat"><b>6</b><span>ночей</span></div>
         <div class="fstat"><b>∞</b><span>океан</span></div>
         <div class="fstat"><b>✦</b><span>камерно</span></div>
         <p class="format__note">Авторское групповое путешествие с заранее сформированной программой и камерной атмосферой.</p>
@@ -635,8 +592,9 @@
       <div class="rise">
         <h2>Что включено</h2>
         <ul>
-          <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Проживание у океана · 2 человека в номере · 7 ночей + завтрак</li>
-          <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Все экскурсии по программе</li>
+          <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Проживание у океана · 2 человека в номере · 6 ночей + завтрак</li>
+          <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Встреча в аэропорту и трансферы</li>
+          <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>3 экскурсии на выбор — входят в стоимость</li>
           <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Дельфины и морские активности</li>
           <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Необитаемые острова</li>
           <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></svg>Снорклинг и рифы</li>
@@ -664,7 +622,7 @@
         <picture><source srcset="media/author/face.webp" type="image/webp"><img class="author__face" src="media/author/face.jpg" alt="Наталия — автор и сопровождающая" loading="lazy" decoding="async"></picture>
         <span class="eyebrow">Автор</span>
         <h2>Меня зовут Наталия</h2>
-        <p>Я организую авторские путешествия по Мальдивам. За годы работы я посетила 33 острова, исследовала архипелаг вдоль и поперёк и хорошо знаю не только самые красивые места, но и местную культуру, традиции, быт и особенности жизни островитян.</p>
+        <p>Я организую авторские путешествия по Мальдивам. За годы работы я посетила 44 острова, исследовала архипелаг вдоль и поперёк и хорошо знаю не только самые красивые места, но и местную культуру, традиции, быт и особенности жизни островитян.</p>
         <p>Мои путешествия — это возможность увидеть настоящие Мальдивы глазами человека, который глубоко знает страну, её людей и самые интересные уголки, скрытые от массового туризма.</p>
       </div>
     </div>
@@ -673,16 +631,18 @@
   <section class="section dates" id="dates">
     <div class="wrap">
       <span class="eyebrow rise">Даты и цены</span>
-      <h2 class="rise">Ближайшие путешествия на Мальдивы 🇲🇻</h2>
+      <h2 class="rise">Собираем группы на сезон 2026/27 🇲🇻</h2>
       <div class="dates__grid">
-        <div class="price-card rise"><div class="price-card__date">24–31 октября 2026</div><div class="price-card__detail">Авторский йога-ретрит</div><div class="price-card__price">1800 €</div></div>
-        <div class="price-card rise"><div class="price-card__date">Ноябрь 2026</div><div class="price-card__detail">Заезды в течение месяца</div><div class="price-card__price">1680 €</div></div>
-        <div class="price-card rise"><div class="price-card__date">Декабрь 2026</div><div class="price-card__detail">Заезды в течение месяца</div><div class="price-card__price">1880 €</div></div>
-        <div class="price-card rise"><div class="price-card__date">Январь 2027</div><div class="price-card__detail">Заезды в течение месяца</div><div class="price-card__price">1800 €</div></div>
+        <div class="price-card rise"><div class="price-card__date">Декабрь 2026</div><div class="price-card__detail">Дата — под группу</div><div class="price-card__price">от 1 700 €</div></div>
+        <div class="price-card rise"><div class="price-card__date">Январь 2027</div><div class="price-card__detail">Дата — под группу</div><div class="price-card__price">от 1 700 €</div></div>
+        <div class="price-card rise"><div class="price-card__date">Февраль 2027</div><div class="price-card__detail">Дата — под группу</div><div class="price-card__price">от 1 700 €</div></div>
+        <div class="price-card rise"><div class="price-card__date">Март 2027</div><div class="price-card__detail">Дата — под группу</div><div class="price-card__price">от 1 700 €</div></div>
+        <div class="price-card rise"><div class="price-card__date">Апрель 2027</div><div class="price-card__detail">Дата — под группу</div><div class="price-card__price">от 1 700 €</div></div>
+        <div class="price-card rise"><div class="price-card__date">Май 2027</div><div class="price-card__detail">Дата — под группу</div><div class="price-card__price">от 1 700 €</div></div>
         <div class="price-card price-card--wide rise"><div class="price-card__date">Необитаемый остров</div><div class="price-card__detail">От 1 до 10 дней</div><p class="price-card__text">Остров, где нет дорогих резортов, ни дорог, ни людей — только вы, океан и белый песок. Приезжаете на день или остаётесь с ночёвкой. Формат и длительность выбираете сами.</p><div class="price-card__price price-card__price--soft">Программа и цены по запросу</div></div>
       </div>
-      <p class="dates__note rise">Небольшие группы, живописные острова, бирюзовый океан, снорклинг с черепахами, необитаемые острова и настоящие Мальдивы без туристической суеты.</p>
-      <p class="dates__deposit rise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6"/><circle cx="12" cy="16.5" r=".1"/></svg>Бронирование места — предоплата 300 €</p>
+      <p class="dates__note rise">Дату поездки я назначаю, когда набирается группа, — так, чтобы было удобно участникам. Выберите месяц, и я запишу вас. Небольшие группы, живописные острова, бирюзовый океан, снорклинг с черепахами, необитаемые острова и настоящие Мальдивы без туристической суеты.</p>
+      <p class="dates__deposit rise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6"/><circle cx="12" cy="16.5" r=".1"/></svg>Бронирование места — предоплата 500 €</p>
       <a class="btn rise" href="#book">Забронировать место</a>
     </div>
   </section>
@@ -698,11 +658,15 @@
           <input id="f-name" type="text" placeholder="Как вас зовут">
         </div>
         <div class="field">
+          <label for="f-month">Удобный месяц</label>
+          <select id="f-month"><option value="">Пока не знаю</option><option>Декабрь 2026</option><option>Январь 2027</option><option>Февраль 2027</option><option>Март 2027</option><option>Апрель 2027</option><option>Май 2027</option></select>
+        </div>
+        <div class="field">
           <label for="f-contact">Контакт (WhatsApp / Telegram)</label>
           <input id="f-contact" type="text" placeholder="+ номер или @ник">
         </div>
         <button class="btn" id="book-btn" type="button">Забронировать место</button>
-        <p class="micro">Группа ограничена 8–10 участниками</p>
+        <p class="micro">Группа до 12 участников</p>
       </div>
 
       <div class="chans">
@@ -764,12 +728,23 @@
     } else { ladeVideo(v); }
   });
 
+  // Werbe-Code: Links wie toursbynatalie.com/?src=R1 haengen [R1] an die WhatsApp-Nachricht,
+  // damit Natalie sieht, welche Anzeige oder welcher Post die Anfrage gebracht hat.
+  var src = '';
+  try {
+    var p = new URLSearchParams(location.search);
+    src = (p.get('src') || p.get('utm_campaign') || sessionStorage.getItem('src') || '').replace(/[^A-Za-z0-9_-]/g,'').slice(0,20);
+    if(src) sessionStorage.setItem('src', src);
+  } catch(e) {}
   document.getElementById('book-btn').addEventListener('click', function(){
     var name = (document.getElementById('f-name').value || '').trim();
     var contact = (document.getElementById('f-contact').value || '').trim();
+    var month = document.getElementById('f-month').value;
     var msg = 'Здравствуйте, Наталия! Хочу забронировать место в путешествии на Мальдивы.';
     if(name) msg += ' Меня зовут ' + name + '.';
+    if(month) msg += ' Удобный месяц: ' + month + '.';
     if(contact) msg += ' Мой контакт: ' + contact + '.';
+    if(src) msg += ' [' + src + ']';
     window.open('https://wa.me/201226883355?text=' + encodeURIComponent(msg), '_blank', 'noopener');
   });
 </script>
