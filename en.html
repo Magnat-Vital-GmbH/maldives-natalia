@@ -275,6 +275,22 @@
   .author p{color:var(--ink-soft);font-size:clamp(1.05rem,2.2vw,1.22rem);margin-top:1.1em;max-width:46ch}
   .author p + p{margin-top:.9em}
 
+  /* ===== ОТЗЫВЫ ===== */
+  .reviews{background:linear-gradient(180deg,var(--abyss),var(--deep))}
+  .reviews .eyebrow{color:var(--shallow)}
+  .reviews h2{color:var(--shell);max-width:22ch;font-size:clamp(1.9rem,4.8vw,3rem)}
+  .reviews__videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,3vw,28px);margin-top:clamp(32px,5vw,52px);max-width:680px}
+  .rvid{margin:0}
+  .rvid video{width:100%;height:auto;aspect-ratio:464/848;object-fit:cover;border-radius:var(--r);background:var(--deep);border:1px solid var(--line-d)}
+  .rvid figcaption{margin-top:12px;font-family:var(--f-disp);font-size:clamp(1.02rem,2.4vw,1.3rem);line-height:1.3;color:var(--shell)}
+  .reviews__quotes{display:grid;gap:clamp(14px,2.5vw,22px);margin-top:clamp(36px,6vw,64px)}
+  @media(min-width:820px){ .reviews__quotes{grid-template-columns:repeat(2,1fr)} .rquote--wide{grid-column:1 / -1} }
+  .rquote{margin:0;padding:clamp(22px,4vw,34px);border-radius:var(--r);border:1px solid var(--line-d);background:rgba(255,255,255,.04)}
+  .rquote p{font-size:clamp(1rem,2.1vw,1.12rem);line-height:1.65;color:var(--shell)}
+  .rquote--wide p{font-family:var(--f-disp);font-size:clamp(1.15rem,2.8vw,1.5rem);line-height:1.5}
+  .rquote cite{display:block;margin-top:16px;font-style:normal;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--shallow)}
+  .reviews__note{margin-top:22px;font-size:.85rem;color:var(--shallow);opacity:.8}
+
   /* ===== 12. ФИНАЛ / БРОНЬ ===== */
   .book{background:linear-gradient(180deg,var(--shell) 0%, var(--sand) 100%);color:var(--ink);position:relative;overflow:hidden}
   .book::before{content:"";position:absolute;right:-10%;top:-30%;width:60vmax;height:60vmax;
@@ -625,6 +641,23 @@
         <p>I organise curated journeys around the Maldives. Over the years I've visited 50 islands, explored the archipelago from end to end, and I know not only the most beautiful spots but also the local culture, traditions, everyday life and the way the islanders live.</p>
         <p>My journeys are a chance to see the real Maldives through the eyes of someone who deeply knows the country, its people and the most fascinating corners hidden from mass tourism.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="section reviews" id="reviews">
+    <div class="wrap">
+      <span class="eyebrow rise">Guest reviews</span>
+      <h2 class="rise">“It was the Maldives that few people ever see”</h2>
+      <div class="reviews__videos">
+        <figure class="rvid rise"><video controls preload="none" playsinline width="464" height="848" poster="media/reviews/guest-1.jpg" aria-label="Video review from a guest"><source src="media/reviews/guest-1.mp4" type="video/mp4"><track kind="subtitles" src="media/reviews/guest-1.en.vtt" srclang="en" label="English" default></video><figcaption>“I dreamed of this for 13 years”</figcaption></figure>
+        <figure class="rvid rise"><video controls preload="none" playsinline width="464" height="848" poster="media/reviews/guest-2.jpg" aria-label="Video review from a guest"><source src="media/reviews/guest-2.mp4" type="video/mp4"><track kind="subtitles" src="media/reviews/guest-2.en.vtt" srclang="en" label="English" default></video><figcaption>“The local island won my heart”</figcaption></figure>
+      </div>
+      <div class="reviews__quotes">
+        <blockquote class="rquote rquote--wide rise"><p>Since coming back from the Maldives I keep seeing videos of Maldives resorts. I watch them and think: how lucky I was to see a different Maldives. A local island with local people, where everyone knows each other. Where they cook their everyday food instead of a buffet that is no different from Turkey. Where a huge beach is just for the two of you. Yes, there are no sun loungers, swings and the like. But there is space, silence and the endless ocean.</p><cite>Trip guest</cite></blockquote>
+        <blockquote class="rquote rise"><p>Natasha, thank you for the trip! You made my dream come true ❤️ I was looking forward to the excursions most of all, and now I even miss the colour of the water. Sometimes I just close my eyes and remember how it looked there… It felt so warm with you! I will definitely go to the Maldives with you again.</p><cite>Trip guest</cite></blockquote>
+        <blockquote class="rquote rise"><p>Natasha, thank you for my dream!!! Since the trip I keep looking through the photos. We saw so much, and so many emotions never made it into the pictures! With you we could simply relax, you took care of everything. And it was so easy with you, as if we had known each other for ages. Thank you for my first Maldives! 🇲🇻</p><cite>Trip guest</cite></blockquote>
+      </div>
+      <p class="reviews__note rise">Translated from Russian. The videos have English subtitles.</p>
     </div>
   </section>
 
