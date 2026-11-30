@@ -275,6 +275,22 @@
   .author p{color:var(--ink-soft);font-size:clamp(1.05rem,2.2vw,1.22rem);margin-top:1.1em;max-width:46ch}
   .author p + p{margin-top:.9em}
 
+  /* ===== ОТЗЫВЫ ===== */
+  .reviews{background:linear-gradient(180deg,var(--abyss),var(--deep))}
+  .reviews .eyebrow{color:var(--shallow)}
+  .reviews h2{color:var(--shell);max-width:22ch;font-size:clamp(1.9rem,4.8vw,3rem)}
+  .reviews__videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,3vw,28px);margin-top:clamp(32px,5vw,52px);max-width:680px}
+  .rvid{margin:0}
+  .rvid video{width:100%;height:auto;aspect-ratio:464/848;object-fit:cover;border-radius:var(--r);background:var(--deep);border:1px solid var(--line-d)}
+  .rvid figcaption{margin-top:12px;font-family:var(--f-disp);font-size:clamp(1.02rem,2.4vw,1.3rem);line-height:1.3;color:var(--shell)}
+  .reviews__quotes{display:grid;gap:clamp(14px,2.5vw,22px);margin-top:clamp(36px,6vw,64px)}
+  @media(min-width:820px){ .reviews__quotes{grid-template-columns:repeat(2,1fr)} .rquote--wide{grid-column:1 / -1} }
+  .rquote{margin:0;padding:clamp(22px,4vw,34px);border-radius:var(--r);border:1px solid var(--line-d);background:rgba(255,255,255,.04)}
+  .rquote p{font-size:clamp(1rem,2.1vw,1.12rem);line-height:1.65;color:var(--shell)}
+  .rquote--wide p{font-family:var(--f-disp);font-size:clamp(1.15rem,2.8vw,1.5rem);line-height:1.5}
+  .rquote cite{display:block;margin-top:16px;font-style:normal;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--shallow)}
+  .reviews__note{margin-top:22px;font-size:.85rem;color:var(--shallow);opacity:.8}
+
   /* ===== 12. ФИНАЛ / БРОНЬ ===== */
   .book{background:linear-gradient(180deg,var(--shell) 0%, var(--sand) 100%);color:var(--ink);position:relative;overflow:hidden}
   .book::before{content:"";position:absolute;right:-10%;top:-30%;width:60vmax;height:60vmax;
@@ -625,6 +641,23 @@
         <p>Ich organisiere kuratierte Reisen über die Malediven. In all den Jahren habe ich 50 Inseln besucht, das Archipel von einem Ende zum anderen erkundet und kenne nicht nur die schönsten Orte, sondern auch die lokale Kultur, Traditionen, den Alltag und das Leben der Inselbewohner.</p>
         <p>Meine Reisen sind die Gelegenheit, die echten Malediven mit den Augen eines Menschen zu sehen, der das Land, seine Menschen und die spannendsten, vom Massentourismus verborgenen Ecken genau kennt.</p>
       </div>
+    </div>
+  </section>
+
+  <section class="section reviews" id="reviews">
+    <div class="wrap">
+      <span class="eyebrow rise">Stimmen unserer Gäste</span>
+      <h2 class="rise">„Das waren die Malediven, die kaum jemand sieht“</h2>
+      <div class="reviews__videos">
+        <figure class="rvid rise"><video controls preload="none" playsinline width="464" height="848" poster="media/reviews/guest-1.jpg" aria-label="Videobotschaft einer Reiseteilnehmerin"><source src="media/reviews/guest-1.mp4" type="video/mp4"><track kind="subtitles" src="media/reviews/guest-1.de.vtt" srclang="de" label="Deutsch" default></video><figcaption>„13 Jahre lang habe ich davon geträumt“</figcaption></figure>
+        <figure class="rvid rise"><video controls preload="none" playsinline width="464" height="848" poster="media/reviews/guest-2.jpg" aria-label="Videobotschaft einer Reiseteilnehmerin"><source src="media/reviews/guest-2.mp4" type="video/mp4"><track kind="subtitles" src="media/reviews/guest-2.de.vtt" srclang="de" label="Deutsch" default></video><figcaption>„Die lokale Insel hat mich erobert“</figcaption></figure>
+      </div>
+      <div class="reviews__quotes">
+        <blockquote class="rquote rquote--wide rise"><p>Seit ich von den Malediven zurück bin, sehe ich ständig Videos von Resorts dort. Ich schaue sie an und denke: Was für ein Glück, dass ich andere Malediven erlebt habe. Eine lokale Insel mit Einheimischen, wo jeder jeden kennt. Wo man das gewöhnliche Essen kocht und kein Buffet hinstellt, das sich in nichts von der Türkei unterscheidet. Wo ein riesiger Strand nur euch beiden gehört. Ja, es gibt keine Liegen, keine Schaukeln und dergleichen. Aber es gibt Weite, Stille und den endlosen Ozean.</p><cite>Reiseteilnehmerin</cite></blockquote>
+        <blockquote class="rquote rise"><p>Natascha, danke dir für die Reise! Du hast meinen Traum erfüllt ❤️ Am meisten habe ich mich auf die Ausflüge gefreut, und jetzt vermisse ich sogar die Farbe des Wassers. Manchmal schließe ich einfach die Augen und erinnere mich, wie sie dort war … Mit dir war es so herzlich! Ich fahre bestimmt noch einmal mit dir auf die Malediven.</p><cite>Reiseteilnehmerin</cite></blockquote>
+        <blockquote class="rquote rise"><p>Natascha, danke dir für meinen Traum!!! Seit der Reise schaue ich mir ständig die Fotos an. Wir haben so viel gesehen, und wie viele Gefühle sind gar nicht auf den Bildern! Mit dir konnte man einfach entspannen, du hast dich um alles gekümmert. Und mit dir war es so leicht, als würden wir uns schon lange kennen. Danke für meine ersten Malediven! 🇲🇻</p><cite>Reiseteilnehmerin</cite></blockquote>
+      </div>
+      <p class="reviews__note rise">Aus dem Russischen übersetzt. Die Videos haben deutsche Untertitel.</p>
     </div>
   </section>
 

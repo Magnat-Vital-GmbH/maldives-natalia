@@ -275,6 +275,22 @@
   .author p{color:var(--ink-soft);font-size:clamp(1.05rem,2.2vw,1.22rem);margin-top:1.1em;max-width:46ch}
   .author p + p{margin-top:.9em}
 
+  /* ===== ОТЗЫВЫ ===== */
+  .reviews{background:linear-gradient(180deg,var(--abyss),var(--deep))}
+  .reviews .eyebrow{color:var(--shallow)}
+  .reviews h2{color:var(--shell);max-width:22ch;font-size:clamp(1.9rem,4.8vw,3rem)}
+  .reviews__videos{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:clamp(12px,3vw,28px);margin-top:clamp(32px,5vw,52px);max-width:680px}
+  .rvid{margin:0}
+  .rvid video{width:100%;height:auto;aspect-ratio:464/848;object-fit:cover;border-radius:var(--r);background:var(--deep);border:1px solid var(--line-d)}
+  .rvid figcaption{margin-top:12px;font-family:var(--f-disp);font-size:clamp(1.02rem,2.4vw,1.3rem);line-height:1.3;color:var(--shell)}
+  .reviews__quotes{display:grid;gap:clamp(14px,2.5vw,22px);margin-top:clamp(36px,6vw,64px)}
+  @media(min-width:820px){ .reviews__quotes{grid-template-columns:repeat(2,1fr)} .rquote--wide{grid-column:1 / -1} }
+  .rquote{margin:0;padding:clamp(22px,4vw,34px);border-radius:var(--r);border:1px solid var(--line-d);background:rgba(255,255,255,.04)}
+  .rquote p{font-size:clamp(1rem,2.1vw,1.12rem);line-height:1.65;color:var(--shell)}
+  .rquote--wide p{font-family:var(--f-disp);font-size:clamp(1.15rem,2.8vw,1.5rem);line-height:1.5}
+  .rquote cite{display:block;margin-top:16px;font-style:normal;font-size:.78rem;letter-spacing:.12em;text-transform:uppercase;color:var(--shallow)}
+  .reviews__note{margin-top:22px;font-size:.85rem;color:var(--shallow);opacity:.8}
+
   /* ===== 12. ФИНАЛ / БРОНЬ ===== */
   .book{background:linear-gradient(180deg,var(--shell) 0%, var(--sand) 100%);color:var(--ink);position:relative;overflow:hidden}
   .book::before{content:"";position:absolute;right:-10%;top:-30%;width:60vmax;height:60vmax;
@@ -624,6 +640,22 @@
         <h2>Меня зовут Наталия</h2>
         <p>Я организую авторские путешествия по Мальдивам. За годы работы я посетила 50 островов, исследовала архипелаг вдоль и поперёк и хорошо знаю не только самые красивые места, но и местную культуру, традиции, быт и особенности жизни островитян.</p>
         <p>Мои путешествия — это возможность увидеть настоящие Мальдивы глазами человека, который глубоко знает страну, её людей и самые интересные уголки, скрытые от массового туризма.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="section reviews" id="reviews">
+    <div class="wrap">
+      <span class="eyebrow rise">Отзывы гостей</span>
+      <h2 class="rise">«Это были те Мальдивы, которые мало кто видит»</h2>
+      <div class="reviews__videos">
+        <figure class="rvid rise"><video controls preload="none" playsinline width="464" height="848" poster="media/reviews/guest-1.jpg" aria-label="Видеоотзыв гостьи"><source src="media/reviews/guest-1.mp4" type="video/mp4"></video><figcaption>«13 лет я об этом мечтала»</figcaption></figure>
+        <figure class="rvid rise"><video controls preload="none" playsinline width="464" height="848" poster="media/reviews/guest-2.jpg" aria-label="Видеоотзыв гостьи"><source src="media/reviews/guest-2.mp4" type="video/mp4"></video><figcaption>«Меня покорил остров локальный»</figcaption></figure>
+      </div>
+      <div class="reviews__quotes">
+        <blockquote class="rquote rquote--wide rise"><p>После возвращения с Мальдив стали часто попадаться видео резортов на Мальдивах. Я смотрю на них и думаю: как же мне повезло побывать на других Мальдивах. На локальном острове с местными жителями, где все друг друга знают. Где готовят свою обыденную еду, а не шведский стол, который ничем не отличается от Турции. Где огромный пляж только для вас двоих. Да, там нет шезлонгов, качелей и тому подобного. Но там есть простор, тишина и необъятный океан.</p><cite>Гостья поездки</cite></blockquote>
+        <blockquote class="rquote rise"><p>Наташа, спасибо тебе за поездку! Ты исполнила мою мечту ❤️ Я больше всего ждала экскурсий, а теперь скучаю даже по цвету воды. Иногда просто закрываю глаза и вспоминаю, какая она там была… С тобой было так душевно! Обязательно ещё раз поеду с тобой на Мальдивы.</p><cite>Гостья поездки</cite></blockquote>
+        <blockquote class="rquote rise"><p>Наташа, спасибо тебе за мою мечту!!! После поездки все время пересматриваю фотографии. Мы столько всего увидели, а сколько эмоций осталось за кадром! С тобой можно было просто отдыхать - ты обо всём позаботилась. И с тобой было так легко, будто мы давно знакомы. Спасибо за мои первые Мальдивы! 🇲🇻</p><cite>Гостья поездки</cite></blockquote>
       </div>
     </div>
   </section>
