@@ -386,6 +386,16 @@
   .dates__deposit svg{width:20px;height:20px;color:var(--lagoon);flex:0 0 auto}
   .dates .btn{margin-top:clamp(22px,4vw,28px)}
 
+  /* ===== КЛЮЧЕВОЕ ОБЕЩАНИЕ И ЧАСТНАЯ ПОЕЗДКА ===== */
+  .hero__in{padding-top:clamp(96px,14vh,130px)}
+  .hero .promise{font-family:var(--f-disp);font-size:clamp(1.2rem,3.2vw,1.65rem);line-height:1.3;color:var(--shell);max-width:30ch;margin:-.1em 0 .9em}
+  .price-card--private{border-color:var(--lagoon);box-shadow:0 18px 40px -28px rgba(6,33,46,.45)}
+  .price-card__list{list-style:none;display:grid;gap:.35em;margin-top:.7em;color:var(--ink);font-size:1rem}
+  @media (min-width:680px){ .price-card__list{grid-template-columns:1fr 1fr;column-gap:2em} }
+  .price-card__list li{display:flex;gap:.7em;align-items:flex-start}
+  .price-card__list li::before{content:"";flex:0 0 auto;width:.4em;height:.75em;margin:.2em .1em 0;border:solid var(--lagoon);border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .dates .price-card .btn{align-self:flex-start;margin-top:.8em}
+
 </style>
 <script type="application/ld+json">
 {
@@ -452,6 +462,16 @@
           "url": "https://toursbynatalie.com/#dates",
           "validFrom": "2026-12-01",
           "validThrough": "2027-05-31"
+        },
+        {
+          "@type": "Offer",
+          "name": "Частная поездка на двоих, 7 дней / 6 ночей",
+          "description": "Цена за двоих, любые даты круглый год, перелёт не включён.",
+          "price": "3600",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock",
+          "url": "https://toursbynatalie.com/#dates",
+          "validFrom": "2026-12-01"
         }
       ]
     },
@@ -497,6 +517,7 @@
     <div class="hero__scrim" aria-hidden="true"></div>
     <div class="hero__in wrap">
       <h1>Мальдивы, которые вы проживёте по-настоящему</h1>
+      <p class="promise">Вам ни о чём не нужно думать, я рядом всю неделю.</p>
       <p class="sub">Авторское путешествие на локальный остров.<br><b>7 дней / 6 ночей · до 12 человек · от&nbsp;1&nbsp;700&nbsp;€</b></p>
       <div class="cta-row">
         <a class="btn" href="#book">Забронировать место</a>
@@ -638,7 +659,7 @@
         <picture><source srcset="media/author/face.webp" type="image/webp"><img class="author__face" src="media/author/face.jpg" alt="Наталия — автор и сопровождающая" loading="lazy" decoding="async"></picture>
         <span class="eyebrow">Автор</span>
         <h2>Меня зовут Наталия</h2>
-        <p>Я организую авторские путешествия по Мальдивам. За годы работы я посетила 50 островов, исследовала архипелаг вдоль и поперёк и хорошо знаю не только самые красивые места, но и местную культуру, традиции, быт и особенности жизни островитян.</p>
+        <p>Я организую авторские путешествия по Мальдивам. Я посетила 50 островов, исследовала архипелаг вдоль и поперёк и хорошо знаю не только самые красивые места, но и местную культуру, традиции, быт и особенности жизни островитян.</p>
         <p>Мои путешествия — это возможность увидеть настоящие Мальдивы глазами человека, который глубоко знает страну, её людей и самые интересные уголки, скрытые от массового туризма.</p>
       </div>
     </div>
@@ -671,6 +692,7 @@
         <div class="price-card rise"><div class="price-card__date">Март 2027</div><div class="price-card__detail">Дата — под группу</div><div class="price-card__price">от 1 700 €</div></div>
         <div class="price-card rise"><div class="price-card__date">Апрель 2027</div><div class="price-card__detail">Дата — под группу</div><div class="price-card__price">от 1 700 €</div></div>
         <div class="price-card rise"><div class="price-card__date">Май 2027</div><div class="price-card__detail">Дата — под группу</div><div class="price-card__price">от 1 700 €</div></div>
+        <div class="price-card price-card--wide price-card--private rise"><div class="price-card__date">Частная поездка на двоих</div><div class="price-card__detail">7 дней / 6 ночей · любые даты круглый год</div><ul class="price-card__list"><li>Полное сопровождение всю неделю</li><li>Встреча в аэропорту</li><li>Завтраки и ужины</li><li>3 экскурсии</li><li>Съёмка с дрона и под водой</li></ul><p class="price-card__text">Перелёт не входит в стоимость. Предоплата 500 € за человека.</p><div class="price-card__price">3 600 € за двоих</div><a class="btn" href="#book" data-pick="private">Забронировать частную поездку</a></div>
         <div class="price-card price-card--wide rise"><div class="price-card__date">Необитаемый остров</div><div class="price-card__detail">От 1 до 10 дней</div><p class="price-card__text">Остров, где нет дорогих резортов, ни дорог, ни людей — только вы, океан и белый песок. Приезжаете на день или остаётесь с ночёвкой. Формат и длительность выбираете сами.</p><div class="price-card__price price-card__price--soft">Программа и цены по запросу</div></div>
       </div>
       <p class="dates__note rise">Дату поездки я назначаю, когда набирается группа, — так, чтобы было удобно участникам. Выберите месяц, и я запишу вас. Небольшие группы, живописные острова, бирюзовый океан, снорклинг с черепахами, необитаемые острова и настоящие Мальдивы без туристической суеты.</p>
@@ -691,7 +713,7 @@
         </div>
         <div class="field">
           <label for="f-month">Удобный месяц</label>
-          <select id="f-month"><option value="">Пока не знаю</option><option>Декабрь 2026</option><option>Январь 2027</option><option>Февраль 2027</option><option>Март 2027</option><option>Апрель 2027</option><option>Май 2027</option></select>
+          <select id="f-month"><option value="">Пока не знаю</option><option>Декабрь 2026</option><option>Январь 2027</option><option>Февраль 2027</option><option>Март 2027</option><option>Апрель 2027</option><option>Май 2027</option><option value="private">Частная поездка на двоих</option></select>
         </div>
         <div class="field">
           <label for="f-contact">Контакт (WhatsApp / Telegram)</label>
@@ -768,13 +790,17 @@
     src = (p.get('src') || p.get('utm_campaign') || sessionStorage.getItem('src') || '').replace(/[^A-Za-z0-9_-]/g,'').slice(0,20);
     if(src) sessionStorage.setItem('src', src);
   } catch(e) {}
+  // Karte Privatreise: waehlt im Formular die Option Privatreise vor
+  document.querySelectorAll('[data-pick]').forEach(function(a){
+    a.addEventListener('click', function(){ document.getElementById('f-month').value = a.dataset.pick; });
+  });
   document.getElementById('book-btn').addEventListener('click', function(){
     var name = (document.getElementById('f-name').value || '').trim();
     var contact = (document.getElementById('f-contact').value || '').trim();
     var month = document.getElementById('f-month').value;
-    var msg = 'Здравствуйте, Наталия! Хочу забронировать место в путешествии на Мальдивы.';
+    var msg = month === 'private' ? 'Здравствуйте, Наталия! Хочу забронировать частную поездку на двоих на Мальдивы.' : 'Здравствуйте, Наталия! Хочу забронировать место в путешествии на Мальдивы.';
     if(name) msg += ' Меня зовут ' + name + '.';
-    if(month) msg += ' Удобный месяц: ' + month + '.';
+    if(month && month !== 'private') msg += ' Удобный месяц: ' + month + '.';
     if(contact) msg += ' Мой контакт: ' + contact + '.';
     if(src) msg += ' [' + src + ']';
     window.open('https://wa.me/201226883355?text=' + encodeURIComponent(msg), '_blank', 'noopener');
