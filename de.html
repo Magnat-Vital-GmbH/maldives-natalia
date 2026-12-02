@@ -386,6 +386,16 @@
   .dates__deposit svg{width:20px;height:20px;color:var(--lagoon);flex:0 0 auto}
   .dates .btn{margin-top:clamp(22px,4vw,28px)}
 
+  /* ===== КЛЮЧЕВОЕ ОБЕЩАНИЕ И ЧАСТНАЯ ПОЕЗДКА ===== */
+  .hero__in{padding-top:clamp(96px,14vh,130px)}
+  .hero .promise{font-family:var(--f-disp);font-size:clamp(1.2rem,3.2vw,1.65rem);line-height:1.3;color:var(--shell);max-width:30ch;margin:-.1em 0 .9em}
+  .price-card--private{border-color:var(--lagoon);box-shadow:0 18px 40px -28px rgba(6,33,46,.45)}
+  .price-card__list{list-style:none;display:grid;gap:.35em;margin-top:.7em;color:var(--ink);font-size:1rem}
+  @media (min-width:680px){ .price-card__list{grid-template-columns:1fr 1fr;column-gap:2em} }
+  .price-card__list li{display:flex;gap:.7em;align-items:flex-start}
+  .price-card__list li::before{content:"";flex:0 0 auto;width:.4em;height:.75em;margin:.2em .1em 0;border:solid var(--lagoon);border-width:0 2px 2px 0;transform:rotate(45deg)}
+  .dates .price-card .btn{align-self:flex-start;margin-top:.8em}
+
 </style>
 <script type="application/ld+json">
 {
@@ -452,6 +462,16 @@
           "url": "https://toursbynatalie.com/de.html#dates",
           "validFrom": "2026-12-01",
           "validThrough": "2027-05-31"
+        },
+        {
+          "@type": "Offer",
+          "name": "Privatreise zu zweit, 7 Tage / 6 Nächte",
+          "description": "Preis für zwei Personen, jeder Termin im Jahr, ohne Flug.",
+          "price": "3600",
+          "priceCurrency": "EUR",
+          "availability": "https://schema.org/InStock",
+          "url": "https://toursbynatalie.com/de.html#dates",
+          "validFrom": "2026-12-01"
         }
       ]
     },
@@ -497,6 +517,7 @@
     <div class="hero__scrim" aria-hidden="true"></div>
     <div class="hero__in wrap">
       <h1>Die Malediven, die du wirklich erlebst</h1>
+      <p class="promise">Du musst an nichts denken, ich bin die ganze Woche bei dir.</p>
       <p class="sub">Eine kuratierte Reise auf eine lokale Insel.<br><b>7 Tage / 6 Nächte · bis 12 Personen · ab&nbsp;1.700&nbsp;€</b></p>
       <div class="cta-row">
         <a class="btn" href="#book">Platz reservieren</a>
@@ -638,7 +659,7 @@
         <picture><source srcset="media/author/face.webp" type="image/webp"><img class="author__face" src="media/author/face.jpg" alt="Natalia — Gastgeberin und Begleiterin" loading="lazy" decoding="async"></picture>
         <span class="eyebrow">Deine Begleiterin</span>
         <h2>Ich heiße Natalia</h2>
-        <p>Ich organisiere kuratierte Reisen über die Malediven. In all den Jahren habe ich 50 Inseln besucht, das Archipel von einem Ende zum anderen erkundet und kenne nicht nur die schönsten Orte, sondern auch die lokale Kultur, Traditionen, den Alltag und das Leben der Inselbewohner.</p>
+        <p>Ich organisiere kuratierte Reisen über die Malediven. Ich habe 50 Inseln besucht, das Archipel von einem Ende zum anderen erkundet und kenne nicht nur die schönsten Orte, sondern auch die lokale Kultur, Traditionen, den Alltag und das Leben der Inselbewohner.</p>
         <p>Meine Reisen sind die Gelegenheit, die echten Malediven mit den Augen eines Menschen zu sehen, der das Land, seine Menschen und die spannendsten, vom Massentourismus verborgenen Ecken genau kennt.</p>
       </div>
     </div>
@@ -672,6 +693,7 @@
         <div class="price-card rise"><div class="price-card__date">März 2027</div><div class="price-card__detail">Termin nach Gruppe</div><div class="price-card__price">ab 1.700 €</div></div>
         <div class="price-card rise"><div class="price-card__date">April 2027</div><div class="price-card__detail">Termin nach Gruppe</div><div class="price-card__price">ab 1.700 €</div></div>
         <div class="price-card rise"><div class="price-card__date">Mai 2027</div><div class="price-card__detail">Termin nach Gruppe</div><div class="price-card__price">ab 1.700 €</div></div>
+        <div class="price-card price-card--wide price-card--private rise"><div class="price-card__date">Privatreise zu zweit</div><div class="price-card__detail">7 Tage / 6 Nächte · jeder Termin, das ganze Jahr</div><ul class="price-card__list"><li>Volle Begleitung die ganze Woche</li><li>Abholung am Flughafen</li><li>Unterkunft 6 Nächte</li><li>Frühstück und Abendessen</li><li>3 Ausflüge</li><li>Drohnen- und Unterwasseraufnahmen</li></ul><p class="price-card__text">Flug nicht inbegriffen. Anzahlung 500 € pro Person.</p><div class="price-card__price">3.600 € für zwei</div><a class="btn" href="#book" data-pick="private">Privatreise reservieren</a></div>
         <div class="price-card price-card--wide rise"><div class="price-card__date">Unbewohnte Insel</div><div class="price-card__detail">1 bis 10 Tage</div><p class="price-card__text">Eine Insel ohne teure Resorts, ohne Straßen, ohne Menschen — nur du, der Ozean und weißer Sand. Du kommst für einen Tag oder bleibst über Nacht. Format und Dauer bestimmst du selbst.</p><div class="price-card__price price-card__price--soft">Programm und Preise auf Anfrage</div></div>
       </div>
       <p class="dates__note rise">Den Reisetermin lege ich fest, sobald die Gruppe voll ist, so dass er für alle passt. Wähle einen Monat, und ich trage dich ein. Kleine Gruppen, malerische Inseln, türkisfarbener Ozean, Schnorcheln mit Schildkröten, unbewohnte Inseln und die echten Malediven ohne Touristentrubel.</p>
@@ -692,7 +714,7 @@
         </div>
         <div class="field">
           <label for="f-month">Wunschmonat</label>
-          <select id="f-month"><option value="">Noch offen</option><option>Dezember 2026</option><option>Januar 2027</option><option>Februar 2027</option><option>März 2027</option><option>April 2027</option><option>Mai 2027</option></select>
+          <select id="f-month"><option value="">Noch offen</option><option>Dezember 2026</option><option>Januar 2027</option><option>Februar 2027</option><option>März 2027</option><option>April 2027</option><option>Mai 2027</option><option value="private">Privatreise zu zweit</option></select>
         </div>
         <div class="field">
           <label for="f-contact">Kontakt (WhatsApp / Telegram)</label>
@@ -769,13 +791,17 @@
     src = (p.get('src') || p.get('utm_campaign') || sessionStorage.getItem('src') || '').replace(/[^A-Za-z0-9_-]/g,'').slice(0,20);
     if(src) sessionStorage.setItem('src', src);
   } catch(e) {}
+  // Karte Privatreise: waehlt im Formular die Option Privatreise vor
+  document.querySelectorAll('[data-pick]').forEach(function(a){
+    a.addEventListener('click', function(){ document.getElementById('f-month').value = a.dataset.pick; });
+  });
   document.getElementById('book-btn').addEventListener('click', function(){
     var name = (document.getElementById('f-name').value || '').trim();
     var contact = (document.getElementById('f-contact').value || '').trim();
     var month = document.getElementById('f-month').value;
-    var msg = 'Hallo Natalia! Ich möchte einen Platz auf der Malediven-Reise buchen.';
+    var msg = month === 'private' ? 'Hallo Natalia! Ich möchte eine Privatreise zu zweit auf die Malediven buchen.' : 'Hallo Natalia! Ich möchte einen Platz auf der Malediven-Reise buchen.';
     if(name) msg += ' Mein Name ist ' + name + '.';
-    if(month) msg += ' Wunschmonat: ' + month + '.';
+    if(month && month !== 'private') msg += ' Wunschmonat: ' + month + '.';
     if(contact) msg += ' Mein Kontakt: ' + contact + '.';
     if(src) msg += ' [' + src + ']';
     window.open('https://wa.me/201226883355?text=' + encodeURIComponent(msg), '_blank', 'noopener');
