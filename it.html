@@ -385,6 +385,11 @@
   .dates__deposit{margin-top:1.1em;display:inline-flex;align-items:center;gap:.6em;font-weight:600;color:var(--ink)}
   .dates__deposit svg{width:20px;height:20px;color:var(--lagoon);flex:0 0 auto}
   .dates .btn{margin-top:clamp(22px,4vw,28px)}
+  .terms{margin-top:clamp(22px,4vw,30px);max-width:62ch}
+  .terms__title{font-size:clamp(1.3rem,3vw,1.6rem);color:var(--ink)}
+  .terms__list{list-style:none;display:grid;gap:.5em;margin-top:.7em;color:var(--ink-soft);font-weight:300;font-size:clamp(.98rem,1.9vw,1.06rem)}
+  .terms__list li{display:flex;gap:.7em;align-items:flex-start}
+  .terms__list li::before{content:"";flex:0 0 auto;width:.4em;height:.75em;margin:.25em .1em 0;border:solid var(--lagoon);border-width:0 2px 2px 0;transform:rotate(45deg)}
 
   /* ===== КЛЮЧЕВОЕ ОБЕЩАНИЕ И ЧАСТНАЯ ПОЕЗДКА ===== */
   .hero__in{padding-top:clamp(96px,14vh,130px)}
@@ -479,8 +484,17 @@
       "@type": "TouristTrip",
       "@id": "https://toursbynatalie.com/it.html#island",
       "name": "Isola disabitata",
-      "description": "Un'isola senza resort, senza strade e senza persone. Da 1 a 10 giorni, programma e prezzi su richiesta.",
+      "description": "Un'isola senza resort, senza strade e senza persone. Da 1 a 10 giorni, da 300 € al giorno a persona.",
       "url": "https://toursbynatalie.com/it.html#dates",
+      "offers": {
+        "@type": "Offer",
+        "name": "Isola disabitata, 1 giorno",
+        "description": "Prezzo al giorno a persona.",
+        "price": "300",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://toursbynatalie.com/it.html#dates"
+      },
       "provider": {
         "@id": "https://toursbynatalie.com/#agency"
       },
@@ -647,7 +661,7 @@
           <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg>Pranzi e cene</li>
           <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg>Spese personali</li>
         </ul>
-        <p class="incl__hint">Si consiglia un'assicurazione di viaggio.<br>Servizi fotografici privati — su richiesta.</p>
+        <p class="incl__hint">L'assicurazione di viaggio è obbligatoria.<br>Servizi fotografici privati — su richiesta.</p>
       </div>
     </div>
   </section>
@@ -694,10 +708,11 @@
         <div class="price-card rise"><div class="price-card__date">Aprile 2027</div><div class="price-card__detail">Data in base al gruppo</div><div class="price-card__price">da 1.700 €</div></div>
         <div class="price-card rise"><div class="price-card__date">Maggio 2027</div><div class="price-card__detail">Data in base al gruppo</div><div class="price-card__price">da 1.700 €</div></div>
         <div class="price-card price-card--wide price-card--private rise"><div class="price-card__date">Viaggio privato per due</div><div class="price-card__detail">7 giorni / 6 notti · qualsiasi data, tutto l'anno</div><ul class="price-card__list"><li>Accompagnamento completo per tutta la settimana</li><li>Accoglienza in aeroporto</li><li>Alloggio 6 notti</li><li>Colazione e cena</li><li>3 escursioni</li><li>Riprese con drone e subacquee</li></ul><p class="price-card__text">Volo non incluso. Acconto di 500 € a persona.</p><div class="price-card__price">3.600 € per due</div><a class="btn" href="#book" data-pick="private">Prenota il viaggio privato</a></div>
-        <div class="price-card price-card--wide rise"><div class="price-card__date">Isola disabitata</div><div class="price-card__detail">Da 1 a 10 giorni</div><p class="price-card__text">Un'isola senza resort costosi, senza strade e senza persone — solo tu, l'oceano e la sabbia bianca. Vieni per un giorno o fermati per la notte. Scegli tu il formato e la durata.</p><div class="price-card__price price-card__price--soft">Programma e prezzi su richiesta</div></div>
+        <div class="price-card price-card--wide rise"><div class="price-card__date">Isola disabitata</div><div class="price-card__detail">Da 1 a 10 giorni</div><p class="price-card__text">Un'isola senza resort costosi, senza strade e senza persone — solo tu, l'oceano e la sabbia bianca. Vieni per un giorno o fermati per la notte. Scegli tu il formato e la durata.</p><div class="price-card__price">da 300 € al giorno a persona</div></div>
       </div>
       <p class="dates__note rise">Fisso la data del viaggio quando il gruppo è completo, così che vada bene a tutti. Scegli un mese e ti metto in lista. Piccoli gruppi, isole suggestive, un oceano turchese, snorkeling con le tartarughe, isole disabitate e le vere Maldive senza il trambusto turistico.</p>
       <p class="dates__deposit rise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6"/><circle cx="12" cy="16.5" r=".1"/></svg>Per riservare un posto — un acconto di 500 €</p>
+      <div class="terms rise"><h3 class="terms__title">Condizioni di prenotazione</h3><ul class="terms__list"><li>L'acconto di 500 € a persona conferma il tuo posto. Non è rimborsabile, ma puoi spostarlo su altre date.</li><li>Il resto si paga sul posto.</li><li>L'assicurazione di viaggio è obbligatoria: stipulala prima della partenza.</li><li>Se il volo è in ritardo o viene cancellato, la notte a Malé è a tuo carico. Ti aiuto a prenotare tutto e ti vengo a prendere il giorno dopo.</li><li>Se devo annullare il viaggio per una situazione critica, ti restituisco i soldi.</li><li>L'organizzatrice dei viaggi sono io, personalmente: Natalia Vishnevskaya.</li></ul></div>
       <a class="btn rise" href="#book">Prenota il tuo posto</a>
     </div>
   </section>

@@ -385,6 +385,11 @@
   .dates__deposit{margin-top:1.1em;display:inline-flex;align-items:center;gap:.6em;font-weight:600;color:var(--ink)}
   .dates__deposit svg{width:20px;height:20px;color:var(--lagoon);flex:0 0 auto}
   .dates .btn{margin-top:clamp(22px,4vw,28px)}
+  .terms{margin-top:clamp(22px,4vw,30px);max-width:62ch}
+  .terms__title{font-size:clamp(1.3rem,3vw,1.6rem);color:var(--ink)}
+  .terms__list{list-style:none;display:grid;gap:.5em;margin-top:.7em;color:var(--ink-soft);font-weight:300;font-size:clamp(.98rem,1.9vw,1.06rem)}
+  .terms__list li{display:flex;gap:.7em;align-items:flex-start}
+  .terms__list li::before{content:"";flex:0 0 auto;width:.4em;height:.75em;margin:.25em .1em 0;border:solid var(--lagoon);border-width:0 2px 2px 0;transform:rotate(45deg)}
 
   /* ===== КЛЮЧЕВОЕ ОБЕЩАНИЕ И ЧАСТНАЯ ПОЕЗДКА ===== */
   .hero__in{padding-top:clamp(96px,14vh,130px)}
@@ -479,8 +484,17 @@
       "@type": "TouristTrip",
       "@id": "https://toursbynatalie.com/#island",
       "name": "Необитаемый остров",
-      "description": "Остров без резортов, дорог и людей. От 1 до 10 дней, программа и цены по запросу.",
+      "description": "Остров без резортов, дорог и людей. От 1 до 10 дней, от 300 € за день с человека.",
       "url": "https://toursbynatalie.com/#dates",
+      "offers": {
+        "@type": "Offer",
+        "name": "Необитаемый остров, 1 день",
+        "description": "Цена за день с человека.",
+        "price": "300",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://toursbynatalie.com/#dates"
+      },
       "provider": {
         "@id": "https://toursbynatalie.com/#agency"
       },
@@ -647,7 +661,7 @@
           <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg>Обеды и ужины</li>
           <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg>Личные расходы</li>
         </ul>
-        <p class="incl__hint">Медицинская страховка рекомендуется.<br>Индивидуальные фотосессии — по предварительной записи.</p>
+        <p class="incl__hint">Страховка на время поездки обязательна.<br>Индивидуальные фотосессии — по предварительной записи.</p>
       </div>
     </div>
   </section>
@@ -693,10 +707,11 @@
         <div class="price-card rise"><div class="price-card__date">Апрель 2027</div><div class="price-card__detail">Дата — под группу</div><div class="price-card__price">от 1 700 €</div></div>
         <div class="price-card rise"><div class="price-card__date">Май 2027</div><div class="price-card__detail">Дата — под группу</div><div class="price-card__price">от 1 700 €</div></div>
         <div class="price-card price-card--wide price-card--private rise"><div class="price-card__date">Частная поездка на двоих</div><div class="price-card__detail">7 дней / 6 ночей · любые даты круглый год</div><ul class="price-card__list"><li>Полное сопровождение всю неделю</li><li>Встреча в аэропорту</li><li>Проживание 6 ночей</li><li>Завтраки и ужины</li><li>3 экскурсии</li><li>Съёмка с дрона и под водой</li></ul><p class="price-card__text">Перелёт не входит в стоимость. Предоплата 500 € за человека.</p><div class="price-card__price">3 600 € за двоих</div><a class="btn" href="#book" data-pick="private">Забронировать частную поездку</a></div>
-        <div class="price-card price-card--wide rise"><div class="price-card__date">Необитаемый остров</div><div class="price-card__detail">От 1 до 10 дней</div><p class="price-card__text">Остров, где нет дорогих резортов, ни дорог, ни людей — только вы, океан и белый песок. Приезжаете на день или остаётесь с ночёвкой. Формат и длительность выбираете сами.</p><div class="price-card__price price-card__price--soft">Программа и цены по запросу</div></div>
+        <div class="price-card price-card--wide rise"><div class="price-card__date">Необитаемый остров</div><div class="price-card__detail">От 1 до 10 дней</div><p class="price-card__text">Остров, где нет дорогих резортов, ни дорог, ни людей — только вы, океан и белый песок. Приезжаете на день или остаётесь с ночёвкой. Формат и длительность выбираете сами.</p><div class="price-card__price">от 300 € за день с человека</div></div>
       </div>
       <p class="dates__note rise">Дату поездки я назначаю, когда набирается группа, — так, чтобы было удобно участникам. Выберите месяц, и я запишу вас. Небольшие группы, живописные острова, бирюзовый океан, снорклинг с черепахами, необитаемые острова и настоящие Мальдивы без туристической суеты.</p>
       <p class="dates__deposit rise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6"/><circle cx="12" cy="16.5" r=".1"/></svg>Бронирование места — предоплата 500 €</p>
+      <div class="terms rise"><h3 class="terms__title">Условия бронирования</h3><ul class="terms__list"><li>Предоплата 500 € с человека подтверждает место. Она не возвращается, но её можно перенести на другие даты.</li><li>Остальная сумма оплачивается на месте.</li><li>Страховка на время поездки обязательна, оформите её заранее.</li><li>Если рейс задерживается или отменяется, ночь в Мале оплачиваете вы. Я помогу всё забронировать и встречу вас на следующий день.</li><li>Если мне придётся отменить поездку из-за критической ситуации, я верну деньги.</li><li>Организатор поездок: Наталья Вишневская лично.</li></ul></div>
       <a class="btn rise" href="#book">Забронировать место</a>
     </div>
   </section>

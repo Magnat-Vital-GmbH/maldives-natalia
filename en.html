@@ -385,6 +385,11 @@
   .dates__deposit{margin-top:1.1em;display:inline-flex;align-items:center;gap:.6em;font-weight:600;color:var(--ink)}
   .dates__deposit svg{width:20px;height:20px;color:var(--lagoon);flex:0 0 auto}
   .dates .btn{margin-top:clamp(22px,4vw,28px)}
+  .terms{margin-top:clamp(22px,4vw,30px);max-width:62ch}
+  .terms__title{font-size:clamp(1.3rem,3vw,1.6rem);color:var(--ink)}
+  .terms__list{list-style:none;display:grid;gap:.5em;margin-top:.7em;color:var(--ink-soft);font-weight:300;font-size:clamp(.98rem,1.9vw,1.06rem)}
+  .terms__list li{display:flex;gap:.7em;align-items:flex-start}
+  .terms__list li::before{content:"";flex:0 0 auto;width:.4em;height:.75em;margin:.25em .1em 0;border:solid var(--lagoon);border-width:0 2px 2px 0;transform:rotate(45deg)}
 
   /* ===== КЛЮЧЕВОЕ ОБЕЩАНИЕ И ЧАСТНАЯ ПОЕЗДКА ===== */
   .hero__in{padding-top:clamp(96px,14vh,130px)}
@@ -479,8 +484,17 @@
       "@type": "TouristTrip",
       "@id": "https://toursbynatalie.com/en.html#island",
       "name": "Uninhabited island",
-      "description": "An island with no resorts, no roads and no people. From 1 to 10 days, programme and prices on request.",
+      "description": "An island with no resorts, no roads and no people. From 1 to 10 days, from 300 € per day per person.",
       "url": "https://toursbynatalie.com/en.html#dates",
+      "offers": {
+        "@type": "Offer",
+        "name": "Uninhabited island, 1 day",
+        "description": "Price per day per person.",
+        "price": "300",
+        "priceCurrency": "EUR",
+        "availability": "https://schema.org/InStock",
+        "url": "https://toursbynatalie.com/en.html#dates"
+      },
       "provider": {
         "@id": "https://toursbynatalie.com/#agency"
       },
@@ -647,7 +661,7 @@
           <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg>Lunches and dinners</li>
           <li><svg class="mark" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M5 12h14"/></svg>Personal expenses</li>
         </ul>
-        <p class="incl__hint">Travel insurance is recommended.<br>Private photo sessions — by prior arrangement.</p>
+        <p class="incl__hint">Travel insurance is required.<br>Private photo sessions — by prior arrangement.</p>
       </div>
     </div>
   </section>
@@ -694,10 +708,11 @@
         <div class="price-card rise"><div class="price-card__date">April 2027</div><div class="price-card__detail">Date set around the group</div><div class="price-card__price">from 1,700 €</div></div>
         <div class="price-card rise"><div class="price-card__date">May 2027</div><div class="price-card__detail">Date set around the group</div><div class="price-card__price">from 1,700 €</div></div>
         <div class="price-card price-card--wide price-card--private rise"><div class="price-card__date">Private trip for two</div><div class="price-card__detail">7 days / 6 nights · any dates, all year round</div><ul class="price-card__list"><li>Full escort all week</li><li>Airport meeting</li><li>Accommodation, 6 nights</li><li>Breakfast and dinner</li><li>3 excursions</li><li>Drone and underwater filming</li></ul><p class="price-card__text">Flight not included. Deposit 500 € per person.</p><div class="price-card__price">3,600 € for two</div><a class="btn" href="#book" data-pick="private">Book a private trip</a></div>
-        <div class="price-card price-card--wide rise"><div class="price-card__date">Uninhabited island</div><div class="price-card__detail">From 1 to 10 days</div><p class="price-card__text">An island with no expensive resorts, no roads and no people — only you, the ocean and white sand. Come for a day or stay overnight. You choose the format and the length.</p><div class="price-card__price price-card__price--soft">Programme and prices on request</div></div>
+        <div class="price-card price-card--wide rise"><div class="price-card__date">Uninhabited island</div><div class="price-card__detail">From 1 to 10 days</div><p class="price-card__text">An island with no expensive resorts, no roads and no people — only you, the ocean and white sand. Come for a day or stay overnight. You choose the format and the length.</p><div class="price-card__price">from 300 € per day per person</div></div>
       </div>
       <p class="dates__note rise">I set the travel date once the group is complete, so that it suits everyone. Choose a month and I'll put you on the list. Small groups, scenic islands, a turquoise ocean, snorkelling with turtles, uninhabited islands and the real Maldives without the tourist bustle.</p>
       <p class="dates__deposit rise"><svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v6"/><circle cx="12" cy="16.5" r=".1"/></svg>To reserve a place — a deposit of 500 €</p>
+      <div class="terms rise"><h3 class="terms__title">Booking terms</h3><ul class="terms__list"><li>A deposit of 500 € per person secures your place. It is non-refundable, but you can move it to other dates.</li><li>The rest is paid on site.</li><li>Travel insurance is required. Please arrange it before you travel.</li><li>If your flight is delayed or cancelled, the night in Malé is at your own cost. I will help you book everything and meet you the next day.</li><li>If I have to cancel the trip because of a critical situation, I will refund your money.</li><li>The trips are organised by me personally, Natalia Vishnevskaya.</li></ul></div>
       <a class="btn rise" href="#book">Book your place</a>
     </div>
   </section>
